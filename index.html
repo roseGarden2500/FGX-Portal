@@ -240,6 +240,7 @@
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
+            gap: 0.75rem;
             margin-bottom: 1rem;
         }
 
@@ -247,6 +248,13 @@
             font-size: 1.4rem;
             font-weight: bold;
             color: #fff;
+        }
+
+        .badge-group {
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+            flex-shrink: 0;
         }
 
         .badge {
@@ -267,6 +275,12 @@
             background-color: rgba(217, 119, 6, 0.2);
             color: #fbbf24;
             border: 1px solid #d97706;
+        }
+
+        .badge.updated {
+            background-color: rgba(244, 63, 94, 0.18);
+            color: #fda4af;
+            border: 1px solid #f43f5e;
         }
 
         .app-desc {
@@ -482,7 +496,10 @@
                 <div>
                     <div class="app-header">
                         <div class="app-name">HONTONE-FGX</div>
-                        <span class="badge free">Free</span>
+                        <div class="badge-group">
+                            <span class="badge updated">Updated</span>
+                            <span class="badge free">Free</span>
+                        </div>
                     </div>
                     <p class="app-desc">受信メール（.msg/.eml）をドラッグ＆ドロップするだけで、送信元認証やドメイン整合性などの技術的ファクトからフィッシング詐欺のリスクを瞬時に判定・可視化するユーティリティ。</p>
                 </div>
@@ -598,6 +615,13 @@
     <section id="changelog" class="changelog-section">
         <h2>Changelog & Updates</h2>
         <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-date">2026年12月</div>
+                <div class="timeline-content">
+                    <h3>HONTONE-FGX v1.1.0 アップデート</h3>
+                    <p>制御文字・難読化検出の強化や MIME エンコードワードのデコード改善に加え、ヘッダーへの対象件名表示や折り返し・縦スクロール対応など UI の視認性を向上。</p>
+                </div>
+            </div>
             <div class="timeline-item">
                 <div class="timeline-date">2026年12月</div>
                 <div class="timeline-content">
